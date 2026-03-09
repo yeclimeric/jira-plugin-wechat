@@ -1,0 +1,10 @@
+<html>
+<head>
+    <meta name="admin.active.section" content="admin_plugins_menu/weChat-jira-plugin-section"/>
+    <meta name="decorator" content="atl.admin"/>
+</head>
+<body>
+    <div id="shdsd-connector-jira-appConfig-root-div"></div>
+    <input type="hidden" id="artifactId" value="$artifactId"/>
+</body>
+</html>

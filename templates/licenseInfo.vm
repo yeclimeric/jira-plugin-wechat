@@ -1,0 +1,5 @@
+<style>
+    input,textarea {box-shadow: none !important;}
+</style>
+<div id="shdsd-connector-jira-licenseInfo-root-div"></div>
+<input type="hidden" id="artifactId" value="$artifactId"/>

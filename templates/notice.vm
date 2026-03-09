@@ -1,0 +1,13 @@
+<html>
+<head>
+    <meta name="admin.active.section" content="atl.jira.proj.config">
+    <meta name="admin.active.tab" content="shdsd-connector-projectSetting-link"/>
+    <meta name="decorator" content="admin">
+    <meta name="projectKey" content="$selectedProject.key"/>
+    <meta name="projectId" content="$selectedProject.id"/>
+</head>
+<body>
+<div id="shdsd-connector-jira-notice-root-div"></div>
+<input type="hidden" id="artifactId" value="$artifactId"/>
+</body>
+</html>

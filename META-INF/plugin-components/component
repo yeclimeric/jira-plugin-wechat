@@ -1,0 +1,4 @@
+com.shdsd.plugin.connector.jira.component.AppUserHandler
+com.shdsd.plugin.connector.jira.component.JiraUserHandler
+com.shdsd.plugin.connector.jira.core.manager.DsdUserManager
+com.shdsd.plugin.connector.jira.schedule.SyncUserSchedule

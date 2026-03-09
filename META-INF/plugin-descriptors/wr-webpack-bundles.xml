@@ -1,0 +1,193 @@
+<bundles>
+  <web-resource key="split_commons183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <resource name="commons183.js" type="download" location="commons183.js" />
+  </web-resource>
+  <web-resource key="commons183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <resource name="commons183.js" type="download" location="commons183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-appConfig183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>appConfig183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="appConfig183.js" type="download" location="appConfig183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-userRelation183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>userRelation183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="userRelation183.js" type="download" location="userRelation183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-autoBinding183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>autoBinding183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="autoBinding183.js" type="download" location="autoBinding183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-notice183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>notice183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="notice183.js" type="download" location="notice183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-licenseInfo183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>licenseInfo183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="licenseInfo183.js" type="download" location="licenseInfo183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-noticeScheme183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>noticeScheme183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="noticeScheme183.js" type="download" location="noticeScheme183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-globalSetting183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>globalSetting183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="globalSetting183.js" type="download" location="globalSetting183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-apiToken183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>apiToken183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="apiToken183.js" type="download" location="apiToken183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-noticeCard183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>noticeCard183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="noticeCard183.js" type="download" location="noticeCard183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-fieldBlacklist183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>fieldBlacklist183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="fieldBlacklist183.js" type="download" location="fieldBlacklist183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-noLicense183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>noLicense183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="noLicense183.js" type="download" location="noLicense183.js" />
+  </web-resource>
+  <web-resource key="entrypoint-main183" name="" state="enabled">
+    <transformation extension="js">
+      <transformer key="jsI18n"/>
+    </transformation>
+    <context>main183</context>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-rest:web-resource-manager</dependency>
+    <dependency>com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path</dependency>
+    <dependency>com.shdsd.plugin.weChat-jira:split_commons183</dependency>
+    <resource name="main183.js" type="download" location="main183.js" />
+  </web-resource>
+  <web-resource key="assets-DEV_PSEUDO_HASH" name="" state="enabled">
+    <resource name="42de2fc796ef5c3d471e740f95c55ad0.png" type="download" location="42de2fc796ef5c3d471e740f95c55ad0.png" />
+    <resource name="0e6e0f46d7504242302bc8055ad9c8c2.gif" type="download" location="0e6e0f46d7504242302bc8055ad9c8c2.gif" />
+    <resource name="90747945122f175e0512b6133fbd7bdf.jpg" type="download" location="90747945122f175e0512b6133fbd7bdf.jpg" />
+    <resource name="d06aed95f58b980be576102bc1adaca6.png" type="download" location="d06aed95f58b980be576102bc1adaca6.png" />
+    <resource name="c5732ab700205c15972041610daaf382.jpg" type="download" location="c5732ab700205c15972041610daaf382.jpg" />
+    <resource name="83c3ef878f3868bfeb723029f86534e1.png" type="download" location="83c3ef878f3868bfeb723029f86534e1.png" />
+    <resource name="14d8657007683daabecda040e991ce5d.png" type="download" location="14d8657007683daabecda040e991ce5d.png" />
+    <resource name="7c37ae83a2c0b7d6576b681c7e93536d.png" type="download" location="7c37ae83a2c0b7d6576b681c7e93536d.png" />
+    <resource name="200f46b3be231f4454958e64d60b36ef.png" type="download" location="200f46b3be231f4454958e64d60b36ef.png" />
+    <resource name="fe561644dec1c7dfa3303f3d068cae80.jpg" type="download" location="fe561644dec1c7dfa3303f3d068cae80.jpg" />
+    <resource name="3721eb1798eea8a01a8f47c4e4b8abcf.jpg" type="download" location="3721eb1798eea8a01a8f47c4e4b8abcf.jpg" />
+    <resource name="803bf8f43a568abaf2b36520c8b63d87.jpg" type="download" location="803bf8f43a568abaf2b36520c8b63d87.jpg" />
+    <resource name="0f63c09d3931e9b51ff3939e3b971190.jpg" type="download" location="0f63c09d3931e9b51ff3939e3b971190.jpg" />
+    <resource name="3ed52ec81096eab0dc6f9e2de8b52abc.jpg" type="download" location="3ed52ec81096eab0dc6f9e2de8b52abc.jpg" />
+    <resource name="579fb1019628483416aa243240e0af01.jpg" type="download" location="579fb1019628483416aa243240e0af01.jpg" />
+    <resource name="834513b38206dbb80b44e2a28ed0ee35.jpg" type="download" location="834513b38206dbb80b44e2a28ed0ee35.jpg" />
+    <resource name="dc4b40c93a0b394d9b1459320089169c.jpg" type="download" location="dc4b40c93a0b394d9b1459320089169c.jpg" />
+    <resource name="1077167744ab80db1b9084e358e6ea89.jpg" type="download" location="1077167744ab80db1b9084e358e6ea89.jpg" />
+    <resource name="603a3fad8dcc89cd57980dd4d9cdb600.png" type="download" location="603a3fad8dcc89cd57980dd4d9cdb600.png" />
+    <resource name="69ff7320ec6169af83726cc036256347.png" type="download" location="69ff7320ec6169af83726cc036256347.png" />
+    <resource name="5799ec28109d51f679b0a7019162f87a.png" type="download" location="5799ec28109d51f679b0a7019162f87a.png" />
+    <resource name="5cae4a44f04f9a3475d3961f67b4b344.png" type="download" location="5cae4a44f04f9a3475d3961f67b4b344.png" />
+    <resource name="b0e3c9edfefb5eac89a3d618799e7589.png" type="download" location="b0e3c9edfefb5eac89a3d618799e7589.png" />
+    <resource name="012485eaa7b5d14d197fc88062df3262.png" type="download" location="012485eaa7b5d14d197fc88062df3262.png" />
+    <resource name="d39e97993ddc405db5fbb5203963867e.png" type="download" location="d39e97993ddc405db5fbb5203963867e.png" />
+    <resource name="20801d0c23567f1bae3f0f4ce20fbd9a.png" type="download" location="20801d0c23567f1bae3f0f4ce20fbd9a.png" />
+    <resource name="28897ff2a6cae5ba26aaf8d08ce8d89d.png" type="download" location="28897ff2a6cae5ba26aaf8d08ce8d89d.png" />
+    <resource name="14a0bbe0b0edf0da5db0f6c3e1947c33.png" type="download" location="14a0bbe0b0edf0da5db0f6c3e1947c33.png" />
+    <resource name="90b43ecee05cc6f6547bf6da6f3c9e96.png" type="download" location="90b43ecee05cc6f6547bf6da6f3c9e96.png" />
+    <resource name="09dfc73f3a4becce629ec70f3d46b5ba.png" type="download" location="09dfc73f3a4becce629ec70f3d46b5ba.png" />
+    <resource name="fd06eacb7f26d659078d73f0b3701c24.png" type="download" location="fd06eacb7f26d659078d73f0b3701c24.png" />
+    <resource name="37e3973086ee5f57b67839d2a2e45448.png" type="download" location="37e3973086ee5f57b67839d2a2e45448.png" />
+    <resource name="056eb5bd278b078ab95b3485f2126816.png" type="download" location="056eb5bd278b078ab95b3485f2126816.png" />
+    <resource name="d2511450d54b67a6cba7a00d4d444f78.png" type="download" location="d2511450d54b67a6cba7a00d4d444f78.png" />
+    <resource name="92ab92d11e7f2967bea2af29aa3e25dc.png" type="download" location="92ab92d11e7f2967bea2af29aa3e25dc.png" />
+    <resource name="430f6d3ca9e8360dc5c8aef9e2950f94.png" type="download" location="430f6d3ca9e8360dc5c8aef9e2950f94.png" />
+    <resource name="30a584ec0620d3f83f164d7a71b60006.png" type="download" location="30a584ec0620d3f83f164d7a71b60006.png" />
+    <resource name="7c7f0d2244ca970724f7b16332904b38.png" type="download" location="7c7f0d2244ca970724f7b16332904b38.png" />
+    <resource name="27ab6f01ae7d57e677d6e0eed1e91ed3.png" type="download" location="27ab6f01ae7d57e677d6e0eed1e91ed3.png" />
+    <resource name="07a87873eb2ea5e917b0068294c1260e.png" type="download" location="07a87873eb2ea5e917b0068294c1260e.png" />
+    <resource name="736167fa5d63819f7e3e55948511f0aa.png" type="download" location="736167fa5d63819f7e3e55948511f0aa.png" />
+    <resource name="7f39a59e49c7bf5d2f7e4219f740039c.png" type="download" location="7f39a59e49c7bf5d2f7e4219f740039c.png" />
+    <resource name="26c0d2a163d0d2f8fdad70a210a8018a.png" type="download" location="26c0d2a163d0d2f8fdad70a210a8018a.png" />
+    <resource name="95eda0554cdc4e1edbfa11417469649a.png" type="download" location="95eda0554cdc4e1edbfa11417469649a.png" />
+    <resource name="8ebaa0fc95f94ee57d3ad17f96240517.png" type="download" location="8ebaa0fc95f94ee57d3ad17f96240517.png" />
+    <resource name="fe8ac43d5fe473f1cdbcbf671b474b7c.png" type="download" location="fe8ac43d5fe473f1cdbcbf671b474b7c.png" />
+    <resource name="04ab04b31097886edb8156f9c3326119.png" type="download" location="04ab04b31097886edb8156f9c3326119.png" />
+    <resource name="ff6e2383a59be89355464ae88ebdd134.png" type="download" location="ff6e2383a59be89355464ae88ebdd134.png" />
+    <resource name="190801a59aebb63f2910c733d8ef2bfb.png" type="download" location="190801a59aebb63f2910c733d8ef2bfb.png" />
+    <resource name="87bef35193dd73944898a957bcbfca27.png" type="download" location="87bef35193dd73944898a957bcbfca27.png" />
+    <resource name="e3660f712db6cdc526bfde972ef2f80c.png" type="download" location="e3660f712db6cdc526bfde972ef2f80c.png" />
+    <resource name="7830f6548b3d724c3ed6ff1ec88ad4d6.png" type="download" location="7830f6548b3d724c3ed6ff1ec88ad4d6.png" />
+    <resource name="d231a7d824694a8f2573c34f304c7b9c.png" type="download" location="d231a7d824694a8f2573c34f304c7b9c.png" />
+  </web-resource>
+</bundles>

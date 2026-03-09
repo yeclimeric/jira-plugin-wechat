@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no">
+    <script type="text/javascript" src="${indexUrl}${resourcePrefixUrl}split_commons${versionNum}/commons${versionNum}.js"></script>
+    <script type="text/javascript" src="${indexUrl}${resourcePrefixUrl}entrypoint-main${versionNum}/main${versionNum}.js"></script>
+    <link type="text/css" rel="stylesheet" href="${indexUrl}${resourcePrefixUrl}connector-jira-static-resources/weui.css">
+    <link type="text/css" rel="stylesheet" href="${indexUrl}${resourcePrefixUrl}connector-jira-static-antd-mobile-resources/antd-mobile.css">
+    <link type="text/css" rel="stylesheet" href="${indexUrl}${resourcePrefixUrl}connector-jira-static-antd-mobile-resources/react-tagsinput.css">
+    <link type="text/css" rel="stylesheet" href="${indexUrl}${resourcePrefixUrl}connector-jira-static-antd-resources/antd.css">
+
+</head>
+<body>
+    <input type="hidden" id="appType" value="${appType}"/>
+    <input type="hidden" id="connector-jira-language" value="${language}"/>
+    <input type="hidden" id="indexUrl" value="${indexUrl}"/>
+    <input type="hidden" id="imagePrefixUrl" value="${imagePrefixUrl}"/>
+    <input type="hidden" id="nodejsServerUrl" value="${nodejsServerUrl}"/>
+    <input type="hidden" id="noticeIssueId" value="${noticeIssueId}"/>
+    <input type="hidden" id="loginState" value="${loginState}"/>
+    <input type="hidden" id="appUserId" value="${appUserId}"/>
+    <input type="hidden" id="artifactId" value="${artifactId}"/>
+    <input type="hidden" id="operateSystem" value="${operateSystem}"/>
+<div id="shdsd-connector-jira-main-root-div">${loading}</div>
+</body>
+</html>
